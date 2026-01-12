@@ -1,0 +1,99 @@
+:root {
+    --bg-color: #0a0a0a;
+    --text-color: #00ff41; /* Matrix green */
+    --ui-color: #ffffff;
+    --accent-color: #00ff41;
+    --font-stack: 'Courier New', Courier, monospace;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--font-stack);
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 1rem;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #333;
+    margin-bottom: 1rem;
+}
+
+h1 {
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    color: var(--ui-color);
+    text-transform: uppercase;
+}
+
+.btn {
+    background: transparent;
+    border: 1px solid var(--ui-color);
+    color: var(--ui-color);
+    padding: 0.5rem 1rem;
+    font-family: var(--font-stack);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+.btn:hover {
+    background: var(--ui-color);
+    color: var(--bg-color);
+}
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.ascii-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#asciiOutput {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 8px; /* Small font for better resolution */
+    line-height: 8px; /* Match font size to prevent gaps */
+    white-space: pre;
+    overflow: hidden;
+    transform-origin: center;
+    /* Optional: Add a subtle glow */
+    text-shadow: 0 0 2px var(--accent-color);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    #asciiOutput {
+        font-size: 5px;
+        line-height: 5px;
+    }
+}

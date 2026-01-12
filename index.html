@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASCII Cam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ASCII CAM</h1>
+            <div class="controls">
+                <button id="toggleBtn" class="btn">Start Camera</button>
+            </div>
+        </header>
+        
+        <main>
+            <div class="ascii-container">
+                <pre id="asciiOutput"></pre>
+            </div>
+        </main>
+
+        <!-- Hidden elements for processing -->
+        <video id="videoFeed" playsinline style="display: none;"></video>
+        <canvas id="processCanvas" style="display: none;"></canvas>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
